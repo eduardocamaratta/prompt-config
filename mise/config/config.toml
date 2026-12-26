@@ -4,7 +4,7 @@ gh     = "2.108.0"
 jq     = "1.8.2"
 node   = "26.15.1"
 python = "3.15.3"
-ruby   = "4.0.10"
+ruby   = "4.1.0"
 
 [settings]
 # All config files on these prefixes will be trusted
